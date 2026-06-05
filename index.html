@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benjamín - Especificaciones - Apple (ES)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- --- Frosted-Glass Global Navigation Header --- -->
+  <header class="global-header">
+    <div class="header-container">
+      <div class="header-logo" id="logo-btn">
+        Benjamin <span>mini</span>
+      </div>
+      <nav class="header-nav">
+        <a href="#features">Features</a>
+        <a href="#design">Design</a>
+        <a href="#apps">Built-in Apps</a>
+        <a href="#specs">Tech Specs</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- --- Hero Section (Hola, Bebé.) --- -->
+  <section class="section hero-section" id="features">
+    <div class="hero-header">
+      <h1 class="h1-title">Hola, Bebé.</h1>
+      <p class="subtitle">Introducción a Benjamín, el nuevo mini en la familia...</p>
+    </div>
+    
+    <div class="imac-container" id="imac-widget">
+      <!-- Generated iMac baby image mockup -->
+      <img src="assets/imac_baby.png" alt="Benjamín en la pantalla de una iMac" class="imac-img">
+    </div>
+  </section>
+
+  <!-- --- Feature Section 1 (Pequeña maravilla.) --- -->
+  <section class="section feature-section-1" id="design">
+    <h2 class="h1-title">Pequeña maravilla.</h2>
+    <p class="body-text">
+      No deje que su tamaño se engañe - El nuevo Benjamín tendrá la energía suficiente para durar toda la vida.
+      Con sólo el 5% del peso de su predecesor, es fácil de llevar todo el día. Por supuesto hay un montón de
+      espacio para crecer, y usted puede pensar a futuro en las actualizaciones de software: nuevas aplicaciones
+      como Caminar y Hablar se descargan e instalarán automáticamente cuando esté listo, de forma gratuita.
+      Por el momento, sin embargo, sólo podemos disfrutar de su súper-portátil, mini tamaño.
+    </p>
+    
+    <div class="ipad-container" id="ipad-widget">
+      <!-- Generated iPad hand mockup -->
+      <img src="assets/ipad_baby.png" alt="Mano sosteniendo la tableta con Benjamín" class="ipad-img">
+    </div>
+  </section>
+
+  <!-- --- Interactive Calendar Date Section --- -->
+  <section class="calendar-section">
+    <div class="calendar-card" id="calendar-widget" title="¡Haz clic para ver una sorpresa!">
+      <div class="calendar-month">Septiembre</div>
+      <div class="calendar-day">10</div>
+    </div>
+  </section>
+
+  <!-- --- Feature Section 2 (Carcasa sin costuras...) --- -->
+  <section class="section feature-section-2">
+    <p class="body-text">
+      Benjamín cuenta con una carcasa sin costuras de 31.5 centímetros hecho de un solo bloque de belleza. 
+      Diez dedos meticulosamente alineados ofrecen la experiencia multi-touch perfecta. Además, viene totalmente 
+      equipado no con una, sino dos cámaras de alta resolución, cada una de las cuales ofrece imágenes en una 
+      impresionante resolución Retina. Los dos micrófonos de ambos lados capturan cada sonido. Y el altavoz 
+      colocado en el centro simplemente te hará volar con un volumen máximo de hasta 120 dB.
+    </p>
+  </section>
+
+  <!-- --- Tech Specs Section --- -->
+  <section class="tech-specs-section" id="specs">
+    
+    <!-- Row: Built-in Apps -->
+    <div class="spec-row" id="apps">
+      <div class="spec-label">Built-in Apps</div>
+      <div class="spec-content">
+        <div class="apps-grid">
+          
+          <!-- App 1: Sonrisa -->
+          <div class="app-item" data-app="sonrisa">
+            <div class="app-icon app-purple">
+              <!-- Baby Smile / Pacifier SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2" fill="none"/>
+                <circle cx="9" cy="9.5" r="1.5" fill="white"/>
+                <circle cx="15" cy="9.5" r="1.5" fill="white"/>
+                <path d="M 8 14.5 Q 12 18.5 16 14.5" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="app-label">Sonrisa</div>
+          </div>
+          
+          <!-- App 2: Llanto -->
+          <div class="app-item" data-app="llanto">
+            <div class="app-icon app-orange">
+              <!-- Speech bubble / Crying alert SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 12h-2v-2h2v2zm0-4h-2V6h2v4z" fill="white"/>
+              </svg>
+            </div>
+            <div class="app-label">Llanto</div>
+          </div>
+          
+          <!-- App 3: Pipi -->
+          <div class="app-item" data-app="pipi">
+            <div class="app-icon app-green">
+              <!-- Diaper SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.5 4H3.5C2.67 4 2 4.67 2 5.5v5c0 3.5 2.5 6.5 6 7.5L12 20l4-2c3.5-1 6-4 6-7.5v-5c0-.83-.67-1.5-1.5-1.5z M12 15c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z" fill="white"/>
+              </svg>
+            </div>
+            <div class="app-label">Pipi</div>
+          </div>
+          
+          <!-- App 4: Caca -->
+          <div class="app-item" data-app="caca">
+            <div class="app-icon app-blue">
+              <!-- Baby Bottle SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2a2 2 0 0 0-2 2v2h4V4a2 2 0 0 0-2-2zm3 6H9c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-1 9h-4v-1h4v1zm0-3h-4v-1h4v1zm0-3h-4V8h4v2z" fill="white"/>
+              </svg>
+            </div>
+            <div class="app-label">Caca</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Row: Size and Weight -->
+    <div class="spec-row">
+      <div class="spec-label">Size and Weight</div>
+      <div class="spec-content">
+        <div class="size-weight-wrapper">
+          <div class="baby-blueprint">
+            <!-- Baby Outline SVG -->
+            <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+              <!-- Head -->
+              <circle cx="50" cy="30" r="16" />
+              <!-- Face Details (ears, pacifier outline) -->
+              <path d="M34 30 A 2 2 0 0 0 34 32 M66 30 A 2 2 0 0 1 66 32" />
+              <circle cx="50" cy="36" r="3" />
+              <!-- Body / Diaper -->
+              <path d="M38 46 C 30 55 30 75 38 85 L 62 85 C 70 75 70 55 62 46 Z" />
+              <path d="M38 72 L 62 72 M 50 72 L 50 85" stroke-dasharray="2 2" />
+              <!-- Arms -->
+              <path d="M38 52 C 28 55 24 62 28 66" />
+              <path d="M62 52 C 72 55 76 62 72 66" />
+              <!-- Legs -->
+              <path d="M42 85 C 40 98 44 105 48 105" />
+              <path d="M58 85 C 60 98 56 105 52 105" />
+            </svg>
+            <div class="measure-line measure-height"></div>
+          </div>
+          <div class="spec-details">
+            <div class="spec-detail-item">
+              <span class="spec-detail-unit">Alto:</span>
+              <span class="spec-detail-num">31.5 cm</span>
+            </div>
+            <div class="spec-detail-item">
+              <span class="spec-detail-unit">Peso:</span>
+              <span class="spec-detail-num">3705 g</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row: Operating System -->
+    <div class="spec-row">
+      <div class="spec-label">Operating System</div>
+      <div class="spec-content">
+        <strong>Baby Software.</strong> (No android gracias a Dios).
+      </div>
+    </div>
+
+    <!-- Row: Finish -->
+    <div class="spec-row">
+      <div class="spec-label">Finish</div>
+      <div class="spec-content">
+        <strong>Baby boy.</strong>
+      </div>
+    </div>
+
+    <!-- Row: Input/Output -->
+    <div class="spec-row">
+      <div class="spec-label">Input/Output</div>
+      <div class="spec-content">
+        Digamos que lo que pones adentro suele salir.
+      </div>
+    </div>
+
+    <!-- Row: Carriers -->
+    <div class="spec-row">
+      <div class="spec-label">Carriers</div>
+      <div class="spec-content">
+        <div class="carrier-widget">
+          <div class="carrier-info">
+            <div class="signal-dots" title="Señal máxima de Mamá">
+              <span class="signal-dot active"></span>
+              <span class="signal-dot active"></span>
+              <span class="signal-dot active"></span>
+              <span class="signal-dot active"></span>
+              <span class="signal-dot active"></span>
+            </div>
+            <span>Mom</span>
+          </div>
+          <div class="carrier-info">
+            <span class="carrier-logo-dad">
+              <svg class="dad-globe" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                <path d="M12 2 A 10 9 0 0 0 12 22 M12 2 A 10 5 0 0 0 12 22 M2 12 H 22 M4 6 H 20 M4 18 H 20" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              </svg>
+              dad
+            </span>
+          </div>
+          <p>El modo de reposo parental desactivado por defecto.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row: Sensors -->
+    <div class="spec-row">
+      <div class="spec-label">Sensors</div>
+      <div class="spec-content">
+        <ul class="sensors-list">
+          <li class="sensor-item">
+            <strong>Auditivo</strong>
+            <p>2 micrófonos de alta ganancia con el accesorio lóbulo de la oreja incluido.</p>
+          </li>
+          <li class="sensor-item">
+            <strong>Visual</strong>
+            <p>2 cámaras iSight de imágenes estereoscópicas en la resolución Retina.</p>
+          </li>
+          <li class="sensor-item">
+            <strong>Táctil</strong>
+            <p>sistema MultiTouch (20 unidades táctiles) que soportan toda la gama de gestos.</p>
+          </li>
+          <li class="sensor-item">
+            <strong>Olfato</strong>
+            <p>388 neuronas receptoras nasales, incrustados en iNose 2.0.</p>
+          </li>
+          <li class="sensor-item">
+            <strong>Gustativo</strong>
+            <p>puede distinguir entre cinco sabores básicos, actualmente limitados a uno (= leche). Sujeto a cambios.</p>
+          </li>
+          <li class="sensor-item">
+            <strong>Vestibular</strong>
+            <p>acelerómetro incorporado para detectar cambios en el movimiento del cuerpo, la dirección y la aceleración. Ayuda al mantenimiento del equilibrio postural y equilibrio. Actualmente en fase beta.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Row: Languages -->
+    <div class="spec-row">
+      <div class="spec-label">Languages</div>
+      <div class="spec-content">
+        <div class="lang-wrapper">
+          <strong>Language Support</strong>
+          <p>Español (Preinstalado por defecto).</p>
+          <p>Se podrán instalar más idiomas a futuro.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- --- Premium Footer --- -->
+  <footer class="global-footer">
+    <div class="footer-container">
+      <div class="footer-text-block">
+        <p>Sobre el espacio: algo a fin de dejar claro que nunca más verás tus archivos y tus cosas de siempre. En el móvil ya tendrás fotos de los padres.</p>
+        <p class="footer-disclaimer">Esta página es una cariñosa parodia de la página de especificaciones del iPad mini de Apple, adaptada para celebrar el nacimiento de Benjamín.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Inicio</a> | 
+        <a href="#design">Diseño</a> | 
+        <a href="#apps">Aplicaciones</a> | 
+        <a href="#specs">Especificaciones Técnicas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- Micro-Interactions Script --- -->
+  <script>
+    // App click alerts (cute details)
+    const appItems = document.querySelectorAll('.app-item');
+    const appAlerts = {
+      sonrisa: "😊 Sonrisa: Esta aplicación se inicia automáticamente al ver caras conocidas. ¡Eficiencia del 100%!",
+      llanto: "🚨 Llanto: Altavoz de 120 dB activado. Frecuencia de actualización muy alta, especialmente a las 3:00 AM.",
+      pipi: "💦 Pipi: Sensor de humedad detectado. Se recomienda cambio de hardware (pañal) inmediato.",
+      caca: "🍼 Caca (Alimentación/Comida): Procesador de entrada de leche funcionando a plena capacidad."
+    };
+
+    appItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const appType = item.getAttribute('data-app');
+        alert(appAlerts[appType] || "Aplicación bebé funcionando correctamente.");
+      });
+    });
+
+    // Logo interactive spin
+    const logo = document.getElementById('logo-btn');
+    logo.addEventListener('click', () => {
+      logo.style.transition = 'transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1)';
+      logo.style.transform = 'rotate(360deg)';
+      setTimeout(() => {
+        logo.style.transform = 'none';
+      }, 800);
+    });
+
+    // Calendar flip alert
+    const calendar = document.getElementById('calendar-widget');
+    calendar.addEventListener('click', () => {
+      calendar.style.transition = 'transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+      calendar.style.transform = 'scale(0.9) rotateY(180deg)';
+      setTimeout(() => {
+        alert("👶 ¡El 10 de Septiembre es el día del gran lanzamiento de Benjamín!");
+        calendar.style.transform = 'none';
+      }, 300);
+    });
+  </script>
+
+</body>
+</html>
